@@ -20,7 +20,7 @@ This project replicates the design and layout of the Spotify web player to pract
 ---
 
 ## 🌐 Live Demo  
-🔗 [Click here to view](https://Manan1127.github.io/spotify-clone/)  
+🔗 [Click here to view](https://manan1127.github.io/Spotify-Clone/)  
 
 ---
 
